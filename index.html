@@ -93,7 +93,7 @@
         if (!url || !/^https:\/\/[a-z0-9-]+\.trycloudflare\.com\/?$/i.test(url))
           throw new Error();
 
-        button.href = url;
+        button.href = url + '/login.html';
         button.classList.remove('disabled');
         button.removeAttribute('aria-disabled');
         status.textContent = 'A Orbit está disponível.';
